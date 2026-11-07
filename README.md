@@ -46,7 +46,7 @@ python -m ccstats --idle 600                   # treat gaps over 10 minutes as i
 
 ## Privacy by construction
 
-The parser keeps only structure: who spoke, which tool, how many tokens, when. **Message text, commands, file paths and tool output are never copied into an event**, so no report format can leak them. A test enforces it: it feeds in transcripts seeded with sentinel strings in a prompt, a shell command, a file path and a tool result, then asserts that none of them appears in the text, JSON or HTML output. Mutating the parser to copy a tool's input makes eleven tests fail.
+The parser keeps only structure: who spoke, which tool, how many tokens, when. **Message text, commands, file paths and tool output are never copied into an event**, so no report format can leak them. A test enforces it: it feeds in transcripts seeded with sentinel strings in a prompt, a shell command, a file path and a tool result, then asserts that none of them appears in the text, JSON or HTML output. Mutating the parser to copy a tool's input makes twelve tests fail.
 
 The HTML report loads nothing and escapes every value (tested with a `<script>` tool name). Everything runs on your machine.
 
