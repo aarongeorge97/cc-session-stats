@@ -1,5 +1,7 @@
 # cc-session-stats
 
+[![ci](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml)
+
 **How do you actually use Claude Code? Statistics from your own transcripts, computed locally, without reading a word of your messages.**
 
 Claude Code keeps a JSONL transcript of every session in `~/.claude/projects`. This tool turns them into numbers: which tools run and how often they fail, how much work goes to subagents, tokens by model, how well the prompt cache is working, and how much time you were really active versus idle. Python 3.9+, standard library only.
