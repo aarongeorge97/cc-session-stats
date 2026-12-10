@@ -4,6 +4,8 @@
 
 **How do you actually use Claude Code? Statistics from your own transcripts, computed locally, without reading a word of your messages.**
 
+<p align="center"><img src="docs/how-it-works.svg" alt="Reads local Claude Code JSONL, keeps counts and metadata only, deduplicates streamed usage, and prints statistics. Sentinel strings must never reach output." width="100%"></p>
+
 Claude Code keeps a JSONL transcript of every session in `~/.claude/projects`. This tool turns them into numbers: which tools run and how often they fail, how much work goes to subagents, tokens by model, how well the prompt cache is working, and how much time you were really active versus idle. Python 3.9+, standard library only.
 
 ![A self-contained HTML report: summary cards, prompts per day, and tool usage bars](docs/report.jpg)
