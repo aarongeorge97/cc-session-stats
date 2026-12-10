@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
-from .parse import SUBAGENT_TOOLS, Event
+from .parse import SUBAGENT_TOOLS
 
 IDLE_SECONDS = 300
 TOKEN_FIELDS = ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens")
@@ -91,7 +91,7 @@ def compute(events, idle_seconds: int = IDLE_SECONDS, since: float | None = None
     for ts_list in sessions.values():
         ts_list.sort()
         st.wall_seconds += ts_list[-1] - ts_list[0]
-        st.active_seconds += sum(b - a for a, b in zip(ts_list, ts_list[1:]) if b - a <= idle_seconds)
+        st.active_seconds += sum(b - a for a, b in zip(ts_list, ts_list[1:], strict=False) if b - a <= idle_seconds)
         st.first_ts = ts_list[0] if st.first_ts is None else min(st.first_ts, ts_list[0])
         st.last_ts = ts_list[-1] if st.last_ts is None else max(st.last_ts, ts_list[-1])
     return st

@@ -1,6 +1,6 @@
 # cc-session-stats
 
-[![ci](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml)
+[![ci](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aarongeorge97/cc-session-stats/badge)](https://scorecard.dev/viewer/?uri=github.com/aarongeorge97/cc-session-stats) [![codeql](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/codeql.yml/badge.svg)](https://github.com/aarongeorge97/cc-session-stats/actions/workflows/codeql.yml)
 
 **How do you actually use Claude Code? Statistics from your own transcripts, computed locally, without reading a word of your messages.**
 

@@ -7,10 +7,10 @@ event, so nothing downstream can leak them.
 from __future__ import annotations
 
 import json
+from collections.abc import Iterator
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
-from typing import Iterator
 
 SUBAGENT_TOOLS = {"Task", "Agent"}
 
@@ -76,7 +76,7 @@ def iter_events(paths: list[Path], stats: ParseStats | None = None) -> Iterator[
     for p in paths:
         stats.files += 1
         try:
-            fh = open(p, encoding="utf-8", errors="replace")
+            fh = open(p, encoding="utf-8", errors="replace")  # noqa: SIM115 - closed by the `with fh` below
         except OSError:
             continue
         with fh:

@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+cc_session_stats.egg-info/PKG-INFO
+cc_session_stats.egg-info/SOURCES.txt
+cc_session_stats.egg-info/dependency_links.txt
+cc_session_stats.egg-info/entry_points.txt
+cc_session_stats.egg-info/top_level.txt
+ccstats/__init__.py
+ccstats/__main__.py
+ccstats/cli.py
+ccstats/parse.py
+ccstats/report.py
+ccstats/stats.py
+tests/test_ccstats.py

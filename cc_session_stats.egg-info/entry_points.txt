@@ -1,0 +1,2 @@
+[console_scripts]
+ccstats = ccstats.cli:main
